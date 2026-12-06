@@ -472,6 +472,20 @@ const APPS = [
 
     ],
   },
+  {
+    name: "Loadout", kind: "App", color: "#7c5cff", facet: 1,
+    repo: "AntiLegend93/Loadout",
+    icon: "images/loadout-icon.png",
+    file: "Setup",
+    tagline: "A neon game launcher for Windows 10/11 that finds your games on its own and tracks every session.",
+    features: [
+      "Turn on Start with Windows so sessions are tracked even when you forget to open Loadout.",
+      "If you quit Loadout mid-game, the session resumes when it starts again (as long as the game is still open).",
+      "Sessions under 10 seconds are discarded (crashes / instant closes).",
+      "Data lives in %APPDATA%\\Loadout\\library.json (Settings → Data → Open). Export/Import makes backups.",
+      "Remove a non-game with the trash icon and keep \"Don't auto-detect it again\" on.",
+    ],
+  },
 ];
 
 const CACHE_MINUTES = 30; // GitHub allows about 60 lookups an hour per visitor, so counts are remembered briefly
